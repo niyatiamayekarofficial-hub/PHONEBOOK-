@@ -1,0 +1,6 @@
+{
+  "name": "Phonebook",
+  "description": "A PostgreSQL-backed contact directory with full CRUD REST APIs, search, pagination, and downloadable FastAPI, Vue 3, and Docker assignment deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
