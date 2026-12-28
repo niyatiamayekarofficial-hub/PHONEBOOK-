@@ -1,3 +1,5 @@
+import knowledgeDocContent from '../../KNOWLEDGE_DOC.md?raw';
+
 export interface KitFile {
   path: string;
   group: 'Backend (FastAPI)' | 'Frontend (Vue 3)' | 'Docker & CI/CD' | 'Documentation';
@@ -1343,6 +1345,7 @@ Full-stack phonebook application built with **FastAPI + SQLAlchemy + PostgreSQL*
 - \`frontend/\` — Vue 3 + Vite + Pinia + Axios + Vue Router UI, Vitest suite, Nginx config, Dockerfile
 - \`docker-compose.yml\` — Multi-container setup linking PostgreSQL, backend, and frontend
 - \`.github/workflows/ci.yml\` — Automated CI workflow
+- \`KNOWLEDGE_DOC.md\` — Progressive Knowledge Bytes walkthrough of the architecture and code
 
 ## 1. Local Development Setup (Without Docker)
 
@@ -1432,6 +1435,17 @@ Because Nginx reverse-proxies \`/api/\` directly to the FastAPI container, a **s
    - API docs: \`https://<your-url>.trycloudflare.com/api/docs\`
    - Contacts endpoint: \`https://<your-url>.trycloudflare.com/api/contacts\`
 5. Keep the terminal running during your demo, and press \`Ctrl+C\` afterward to close the tunnel.
+
+## 5. Knowledge Doc
+
+For a bite-sized, progressive walkthrough of how each part of this Phonebook app works (database model, validation, search/pagination, duplicate handling, Pinia store, Docker Compose, Nginx proxy, and isolated tests), read **[KNOWLEDGE_DOC.md](./KNOWLEDGE_DOC.md)**.
 `,
+  },
+  {
+    path: 'KNOWLEDGE_DOC.md',
+    group: 'Documentation',
+    language: 'markdown',
+    summary: 'Progressive Knowledge Bytes walkthrough covering the backend, frontend, Docker, Nginx, and tests.',
+    content: knowledgeDocContent,
   },
 ];
